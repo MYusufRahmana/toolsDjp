@@ -1,0 +1,66 @@
+#cbd-panel {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 2147483647;
+  width: 260px;
+  padding: 14px 16px;
+  background: #ffffff;
+  border: 1px solid #d0d5dd;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  font-size: 13px;
+  color: #101828;
+}
+
+#cbd-panel .cbd-title {
+  font-weight: 700;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#cbd-panel .cbd-dot {
+  color: #d92d20;
+}
+
+#cbd-panel .cbd-btn {
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#cbd-panel .cbd-btn-primary {
+  padding: 9px;
+  border: 0;
+  background: #d92d20;
+  color: #ffffff;
+}
+
+#cbd-panel .cbd-btn-primary:hover {
+  background: #b42318;
+}
+
+#cbd-panel .cbd-btn-ghost {
+  padding: 7px;
+  margin-top: 6px;
+  border: 1px solid #d0d5dd;
+  background: #ffffff;
+  color: #344054;
+  font-weight: 500;
+}
+
+#cbd-panel .cbd-status {
+  margin-top: 8px;
+  color: #475467;
+  line-height: 1.4;
+}
+
+#cbd-panel .cbd-note {
+  margin-top: 6px;
+  font-size: 11px;
+  color: #98a2b3;
+}

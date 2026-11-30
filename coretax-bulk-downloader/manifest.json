@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Coretax Bulk Downloader",
+  "version": "1.0.0",
+  "description": "Download/cetak massal Faktur Pajak & Bukti Potong PPh di Coretax DJP sekali klik (memakai sesi login yang sudah aktif).",
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://coretaxdjp.pajak.go.id/*"],
+      "js": ["content.js"],
+      "css": ["panel.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
