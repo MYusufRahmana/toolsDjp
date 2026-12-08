@@ -3,7 +3,7 @@
   bottom: 20px;
   right: 20px;
   z-index: 2147483647;
-  width: 260px;
+  width: 268px;
   padding: 14px 16px;
   background: #ffffff;
   border: 1px solid #d0d5dd;
@@ -22,15 +22,14 @@
   gap: 6px;
 }
 
-#cbd-panel .cbd-dot {
-  color: #d92d20;
-}
+#cbd-panel .cbd-dot { color: #d92d20; }
 
 #cbd-panel .cbd-btn {
   width: 100%;
   border-radius: 8px;
   cursor: pointer;
   font-weight: 600;
+  box-sizing: border-box;
 }
 
 #cbd-panel .cbd-btn-primary {
@@ -38,20 +37,37 @@
   border: 0;
   background: #d92d20;
   color: #ffffff;
+  margin-bottom: 6px;
+}
+#cbd-panel .cbd-btn-primary:hover { background: #b42318; }
+
+#cbd-panel .cbd-btn-outline {
+  padding: 8px;
+  border: 1px solid #d92d20;
+  background: #fff;
+  color: #d92d20;
+}
+#cbd-panel .cbd-btn-outline:hover { background: #fef3f2; }
+#cbd-panel .cbd-btn-outline.cbd-active {
+  background: #d92d20;
+  color: #fff;
 }
 
-#cbd-panel .cbd-btn-primary:hover {
-  background: #b42318;
+#cbd-panel .cbd-row {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
 }
 
 #cbd-panel .cbd-btn-ghost {
   padding: 7px;
-  margin-top: 6px;
   border: 1px solid #d0d5dd;
   background: #ffffff;
   color: #344054;
   font-weight: 500;
+  font-size: 12px;
 }
+#cbd-panel .cbd-btn-ghost:hover { background: #f9fafb; }
 
 #cbd-panel .cbd-status {
   margin-top: 8px;
@@ -63,4 +79,5 @@
   margin-top: 6px;
   font-size: 11px;
   color: #98a2b3;
+  line-height: 1.4;
 }
